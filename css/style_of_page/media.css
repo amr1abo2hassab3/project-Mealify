@@ -1,0 +1,154 @@
+/* sm */
+@media (min-width:640px) {
+    .container {
+        width: 80%;
+    }
+
+    .input-footer form {
+        flex-direction: row;
+        gap: 5px;
+    }
+
+    .home .img-home img {
+        width: 80%;
+    }
+
+}
+
+/* md */
+@media (min-width:768px) {
+    .card-body {
+        width: calc(100% / 2);
+        padding: 0 15px;
+    }
+
+    .content-gallery {
+        height: 1542px;
+    }
+
+    .content-gallery .item-food {
+        width: calc(100% / 2 - 20px);
+    }
+
+    .main-from {
+        flex-direction: row;
+        gap: 20px;
+    }
+
+    .main-from div {
+        width: calc(50% - 10px);
+    }
+
+    .contact-details {
+        flex-flow: row wrap;
+    }
+
+    .box-contact {
+        width: calc(50% - 15px);
+    }
+
+    .footer .content-footer {
+        flex-direction: row;
+        padding: 0;
+    }
+
+    .footer .content-footer .content-footer-left {
+        width: calc(50% - 15px);
+    }
+
+    .footer .content-footer .content-footer-center {
+        width: 100%;
+        order: 1;
+    }
+
+    .footer .content-footer .content-footer-right {
+        width: calc(50% - 15px);
+    }
+
+    .home .img-home img {
+        width: 60%;
+    }
+}
+
+/* lg */
+@media (min-width:1024px) {
+    .container {
+        width: 80%;
+    }
+
+    .card-body {
+        width: calc(100% / 3);
+    }
+
+    .content-gallery {
+        height: 928px;
+    }
+
+    .content-gallery .item-food {
+        width: calc(100% / 3 - 20px);
+    }
+
+    .home .container {
+        flex-direction: row;
+        text-align: left;
+    }
+
+    .btn-group {
+        justify-content: flex-start;
+    }
+
+    .home .img-home {
+        margin-top: 0;
+    }
+
+    .home .img-home img {
+        width: 100%;
+    }
+
+    .icon-nav-list {
+        display: none;
+    }
+
+    .nav-links{
+        display: block;
+    }
+}
+
+
+
+/* xl */
+@media (min-width:1280px) {
+    .container {
+        width: 70%;
+    }
+
+    .footer .content-footer {
+        flex-direction: row;
+        padding: 0;
+        gap: 20px;
+    }
+
+    .footer .content-footer .content-footer-left {
+        width: 25%;
+    }
+
+    .footer .content-footer .content-footer-center {
+        width: 45%;
+        order: 1;
+    }
+
+    .footer .content-footer .content-footer-right {
+        width: 25%;
+    }
+
+    .home .img-home img {
+        width: 80%;
+    }
+}
+
+/* xxl */
+@media (min-width:1536px) {
+    .content-gallery {
+        height: 1170px;
+    }
+}
